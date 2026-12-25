@@ -63,7 +63,6 @@ if p_value < 0.05:
     print("Statistically significant difference detected.")
 else:
     print("No statistically significant difference detected.")
-
 # 8. Visualize Data
 plt.figure(figsize=(9, 5))
 plt.bar(df["Team"], df["Score"])
