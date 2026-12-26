@@ -1,0 +1,16 @@
+
+{
+  "name": "hackindia-express-api",
+  "version": "1.0.0",
+  "description": "Recruiter-ready Express 5 REST API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
