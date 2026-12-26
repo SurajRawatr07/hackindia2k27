@@ -10,3 +10,11 @@ scikit-learn
 openai
 anthropic
 google-generativeai
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+chromadb
+langgraph
+crewai
+autogen-agentchat
