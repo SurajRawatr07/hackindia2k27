@@ -7,3 +7,6 @@ matplotlib
 seaborn
 plotly
 scikit-learn
+openai
+anthropic
+google-generativeai
